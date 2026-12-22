@@ -778,7 +778,9 @@ Papers below are grouped by task first (see [Papers](#papers)), then cross-liste
 ### Egocentric Video Generation & World Models
 
 <details>
-<summary>Show papers (19)</summary>
+<summary>Show papers (20)</summary>
+
+- [Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333) - Khai Loong Aw, Klemen Kotar, Wanhee Lee, Seungwoo Kim, Khaled Jedoui, Rahul Venkatesh, Lilian Naing Chen, Michael C. Frank, and Daniel L. K. Yamins. arXiv 2026. [[code]](https://github.com/awwkl/ZWM)
 
 - [World Models for Learning Dexterous Hand-Object Interactions from Human Videos](https://arxiv.org/abs/2512.13644) - Raktim Goswami, Amir Bar, David Fan, Tsung-Yen Yang, Gaoyue Zhou, Prashanth Krishnamurthy, Michael Rabbat, Farshad Khorrami, and Yann LeCun. In ECCV 2026.
 
