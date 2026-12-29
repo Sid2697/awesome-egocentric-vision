@@ -1747,6 +1747,7 @@ A quick-reference table of some of the most prominent egocentric datasets/benchm
 
 ### All Datasets
 
+- [Skilled Work Stereo](https://huggingface.co/datasets/augmentdata/skilled-work-stereo) - 1.7 hours in 39 episodes of skilled workshop work across 12 trades, such as metal fabrication, welding, carpentry and footwear, recorded with two calibrated cameras and an IMU on a cap, with a task description for each episode, in LeRobot v3 format.
 - [LongEgoRefer](https://github.com/shunya-kato/LongEgoRefer) - 1,498 referring expressions over long-form Ego4D videos averaging 45 minutes each, for spatio-temporal grounding of referred objects in untrimmed egocentric video. [[paper]](https://arxiv.org/abs/2607.02096)
 - [EgoSAT](https://leiyj23.github.io/EgoSAT/) - 1,997 videos spanning 165 hours of egocentric footage with around 4,800 question-answer pairs for streaming interaction understanding, released as annotations over Ego4D source videos. [[paper]](https://arxiv.org/abs/2606.24422)
 - [EgoTraj](https://github.com/yehiahmad/EgoTraj) - 75 sequences of real-world pedestrian navigation recorded with Meta Quest Pro, with synchronized RGB video, 6-DoF head poses, per-frame 3D gaze vectors, and scene annotations, for egocentric human trajectory forecasting. [[paper]](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/14919.pdf)
